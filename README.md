@@ -34,6 +34,7 @@ Comprehensive AI-powered news aggregation and analysis tools.
 - **[ai-daily-digest](https://github.com/vigorX777/ai-daily-digest)** ⭐⭐⭐ - TypeScript + Bun powered five-step pipeline for daily AI digests.
 - **[ai-daily-skill](https://github.com/geekjourneyx/ai-daily-skill)** ⭐⭐⭐ - Daily AI skill reports and learning resources.
 - **[CloudFlare-AI-Insight-Daily](https://github.com/justlovemaki/CloudFlare-AI-Insight-Daily)** ⭐⭐⭐ - Cloudflare Workers + Gemini powered daily AI insights with GitHub Pages deployment.
+- **[NeutralWire](https://github.com/rninej/NeutralWire)** ⭐⭐⭐ - Free, MIT licensed news reader that uses AI summaries to group the same story from outlets across the political spectrum (87 curated sources), and publishes an RSS/JSON feed of every grouped story.
 
 ---
 
