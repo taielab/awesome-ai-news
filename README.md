@@ -48,6 +48,7 @@ Tools for RSS feed processing, filtering, and AI enhancement.
 - **[FeedMe](https://github.com/Seanium/FeedMe)** ⭐⭐⭐⭐ - Lightweight React-based RSS reader with AI summaries and zero-cost deployment.
 - **[AI-RSS](https://github.com/wolfitem/AI-RSS)** ⭐⭐⭐ - AI-enhanced RSS reading experience.
 - **[huntly](https://github.com/lcomplete/huntly)** ⭐⭐⭐ - Information management and knowledge organization tool.
+- **[Frontier AI Feed Reader](https://github.com/amir-h-rassafi/frontier-rss-reader)** ⭐⭐⭐ - Zero-dependency Chrome MV3 extension (New Tab & Side Panel) on the [Chrome Web Store](https://chromewebstore.google.com/detail/frontier-ai-feed-reader/fahecahilojnminbenmjifpaopiofghk) sorting 17 frontier AI labs and engineering blogs into 7 layers with instant search, 14-day terrain overview, and OPML export. *Zero Dependencies*
 
 ---
 
