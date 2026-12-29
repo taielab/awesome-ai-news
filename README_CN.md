@@ -48,6 +48,7 @@ RSS 订阅源处理、过滤和 AI 增强工具。
 - **[FeedMe](https://github.com/Seanium/FeedMe)** ⭐⭐⭐⭐ - 轻量级 React RSS 阅读器，支持 AI 摘要和零成本部署。
 - **[AI-RSS](https://github.com/wolfitem/AI-RSS)** ⭐⭐⭐ - AI 增强的 RSS 阅读体验。
 - **[huntly](https://github.com/lcomplete/huntly)** ⭐⭐⭐ - 信息管理和知识组织工具。
+- **[Frontier AI Feed Reader](https://github.com/amir-h-rassafi/frontier-rss-reader)** ⭐⭐⭐ - 零依赖 Chrome MV3 扩展（新标签页与侧边栏，已上架 [Chrome 应用商店](https://chromewebstore.google.com/detail/frontier-ai-feed-reader/fahecahilojnminbenmjifpaopiofghk)），将 17 家前沿 AI 实验室与工程博客按 7 大层级本地分类，支持即时检索、14 天动态地形图与 OPML 导出。*零依赖*
 
 ---
 
