@@ -34,6 +34,7 @@ Comprehensive AI-powered news aggregation and analysis tools.
 - **[ai-daily-digest](https://github.com/vigorX777/ai-daily-digest)** ⭐⭐⭐ - TypeScript + Bun powered five-step pipeline for daily AI digests.
 - **[ai-daily-skill](https://github.com/geekjourneyx/ai-daily-skill)** ⭐⭐⭐ - Daily AI skill reports and learning resources.
 - **[CloudFlare-AI-Insight-Daily](https://github.com/justlovemaki/CloudFlare-AI-Insight-Daily)** ⭐⭐⭐ - Cloudflare Workers + Gemini powered daily AI insights with GitHub Pages deployment.
+- **[FinHot](https://github.com/wangdada8208/finhot-mcp)** ⭐⭐⭐⭐ - Bilingual (Chinese/English) AI-curated financial market intelligence hotlist with daily, weekly and monthly briefings, public MCP server, REST API, RSS feeds and llms.txt. *MCP Ready*
 
 ---
 
